@@ -1,0 +1,302 @@
+[
+  {
+    "ticker": "180640",
+    "name": "한진칼",
+    "verdict": "차단 → 매매 보류",
+    "shares": 7,
+    "setup": "추세지속",
+    "why": "20·60·120일선 정배열, 20일선이 오르는 중입니다",
+    "entry": 253000,
+    "entry_zone": [
+      251735,
+      254265
+    ],
+    "stop": 240350,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        278300,
+        0.5
+      ],
+      [
+        290950,
+        0.5
+      ]
+    ],
+    "target": 278300,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "20일선이 60일선 아래로 내려가면(역배열) 무효",
+    "stop_atr_multiple": 0.5
+  },
+  {
+    "ticker": "180640",
+    "name": "한진칼",
+    "verdict": "차단 → 매매 보류",
+    "shares": 7,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 253000,
+    "entry_zone": [
+      251735,
+      254265
+    ],
+    "stop": 240350,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        278300,
+        0.5
+      ],
+      [
+        290950,
+        0.5
+      ]
+    ],
+    "target": 278300,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.5
+  },
+  {
+    "ticker": "068270",
+    "name": "셀트리온",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 221000,
+    "entry_zone": [
+      219895,
+      222105
+    ],
+    "stop": 209950,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        243100,
+        0.5
+      ],
+      [
+        254150,
+        0.5
+      ]
+    ],
+    "target": 243100,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 1.29
+  },
+  {
+    "ticker": "068270",
+    "name": "셀트리온",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "추세지속",
+    "why": "20·60·120일선 정배열, 20일선이 오르는 중입니다",
+    "entry": 221000,
+    "entry_zone": [
+      219895,
+      222105
+    ],
+    "stop": 209950,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        243100,
+        0.5
+      ],
+      [
+        254150,
+        0.5
+      ]
+    ],
+    "target": 243100,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "20일선이 60일선 아래로 내려가면(역배열) 무효",
+    "stop_atr_multiple": 1.29
+  },
+  {
+    "ticker": "086280",
+    "name": "현대글로비스",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "눌림목",
+    "why": "상승 추세 중 20일선까지 밀렸다가 지지받았습니다",
+    "entry": 201500,
+    "entry_zone": [
+      200492,
+      202507
+    ],
+    "stop": 191425,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        221650,
+        0.5
+      ],
+      [
+        231725,
+        0.5
+      ]
+    ],
+    "target": 221650,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 60일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 1.23
+  },
+  {
+    "ticker": "003550",
+    "name": "LG",
+    "verdict": "차단 → 매매 보류",
+    "shares": 21,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 93300,
+    "entry_zone": [
+      92834,
+      93766
+    ],
+    "stop": 88635,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        102630,
+        0.5
+      ],
+      [
+        107295,
+        0.5
+      ]
+    ],
+    "target": 102630,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 1.14
+  },
+  {
+    "ticker": "006800",
+    "name": "미래에셋증권",
+    "verdict": "차단 → 매매 보류",
+    "shares": 85,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 23350,
+    "entry_zone": [
+      23233,
+      23467
+    ],
+    "stop": 22182,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        25685,
+        0.5
+      ],
+      [
+        26852,
+        0.5
+      ]
+    ],
+    "target": 25685,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 0.8
+  },
+  {
+    "ticker": "000270",
+    "name": "기아",
+    "verdict": "차단 → 매매 보류",
+    "shares": 21,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 95100,
+    "entry_zone": [
+      94624,
+      95575
+    ],
+    "stop": 90345,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        104610,
+        0.5
+      ],
+      [
+        109365,
+        0.5
+      ]
+    ],
+    "target": 104610,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 1.13
+  },
+  {
+    "ticker": "012450",
+    "name": "한화에어로스페이스",
+    "verdict": "차단 → 매매 보류",
+    "shares": 3,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 661000,
+    "entry_zone": [
+      657695,
+      664305
+    ],
+    "stop": 627950,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        727100,
+        0.5
+      ],
+      [
+        760150,
+        0.5
+      ]
+    ],
+    "target": 727100,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 0.91
+  },
+  {
+    "ticker": "196170",
+    "name": "알테오젠",
+    "verdict": "차단 → 매매 보류",
+    "shares": 10,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 188100,
+    "entry_zone": [
+      187160,
+      189040
+    ],
+    "stop": 178695,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        206910,
+        0.5
+      ],
+      [
+        216315,
+        0.5
+      ]
+    ],
+    "target": 206910,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 0.8
+  }
+]
