@@ -26,6 +26,13 @@ lookback_days: 1100
 screen:
   top_n: 3
 
+# 회사 기초 조사 (DART 전자공시). 환경 변수 DART_API_KEY + 허용 도메인 opendart.fss.or.kr 필요.
+# 키가 없으면 '자료 없음'으로 적고 나머지 브리핑은 그대로 돕니다.
+dart:
+  enabled: true
+  disclosure_days: 7   # 최근 며칠 공시를 볼지 (뉴스공시부의 1차 근거)
+  years: 10            # 대가 점검표에 쓸 사업보고서 햇수 (2015년부터 있음)
+
 # 운용부: 손절은 -5%(risk.stop_loss_pct), 익절은 2단계로 나눠 팝니다.
 plan:
   take_profit:        # [수익률 %, 파는 비율]

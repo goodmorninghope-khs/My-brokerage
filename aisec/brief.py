@@ -96,6 +96,26 @@ def card(c: dict) -> list[str]:
     return lines
 
 
+def company_section(comp: dict) -> list[str]:
+    """DART 공시 알림과 대가 점검표 한 줄 요약 (코드). 자세한 것은 dossier_<코드>.md."""
+    if not comp:
+        return []
+    lines = ["## 공시 알림 · 대가 점검표 (DART, 코드)"]
+    if comp.get("error"):
+        return lines + [f"- 자료 없음: {comp['error']}", ""]
+    for t, c in comp.get("tickers", {}).items():
+        d = c.get("disclosures")
+        if d is None:
+            disc = "공시 자료 없음"
+        else:
+            n = c.get("counts", {})
+            disc = f"최근 {comp.get('days', 7)}일 공시 {len(d)}건(! {n.get('!', 0)} · 내부자 {n.get('내부자', 0)})"
+        lines.append(f"- {c['name']}({t}): {disc} · {c.get('masters') or '대가 점검표 자료 없음'}")
+        for x in [x for x in (d or []) if x["tag"] in ("!", "내부자")][:3]:
+            lines.append(f"  - [{x['tag']}] {x['date']} {x['title']} {x['url']}")
+    return lines + ["- 해석: [[뉴스공시부가 '!' 공시를 읽고 한 줄. 없으면 '가격에 닿는 새 공시 없음']]", ""]
+
+
 def render(ctx: dict) -> str:
     """ctx: summary(screen.json 내용) · picks(후보 전체 dict) · holdings_text · holding_notes · paper_lines · counts."""
     s, mkt = ctx["summary"], ctx["summary"]["market"]
@@ -124,6 +144,7 @@ def render(ctx: dict) -> str:
         lines.append(f"- (코드) 원칙 추천: 없음 — {why}")
     lines.append(f"- (코드) 시장: {mkt.get('regime')} · 급변 규칙 {'켜짐' if mkt.get('shock') else '꺼짐'}")
     lines += ["", "## 모의투자 장부", *(ctx.get("paper_lines") or ["- 장부 없음"]), ""]
+    lines += company_section(s.get("company") or {})
 
     if ctx.get("holdings_text"):
         lines += [ctx["holdings_text"].replace("\n- [ ] 제안대로   [ ] 일부만   [ ] 보류   ← 대표님 결재\n", "\n"), ""]

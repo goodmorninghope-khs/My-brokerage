@@ -10,7 +10,7 @@ from pathlib import Path
 
 import yaml
 
-from . import backtest, brief, candles, data, holdings, indicators, market, plan, risk, setups, strength
+from . import backtest, brief, candles, company, data, disclosures, holdings, indicators, market, masters, plan, risk, setups, strength
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -166,6 +166,22 @@ def main() -> int:
             picks.append(c)
             seen.add(c["ticker"])
 
+    # 회사 기초 조사(DART): 공시 꼬리표 · 대가 점검표 · 최근 분기 실적. 숫자는 코드가, 해석은 부서가.
+    dcfg = cfg.get("dart") or {}
+    days = int(dcfg.get("disclosure_days", 7))
+    client, dart_err = company.make_client() if dcfg.get("enabled", True) else (None, "config.yaml dart.enabled=false")
+    comp = {"days": days, "tickers": {}}
+    if dart_err:
+        failures["dart"] = f"{dart_err} → 공시·대가 점검표 없이 진행합니다."
+        comp["error"] = dart_err
+
+    def research(t: str, name: str) -> list[str]:
+        res = company.research(t, client, snaps[t]["close"], days, int(dcfg.get("years", 10)))
+        comp["tickers"][t] = {"name": name, "disclosures": res["disclosures"],
+                              "counts": disclosures.counts(res["disclosures"] or []),
+                              "masters": masters.headline(res["masters"]) if res["masters"] else None}
+        return company.dossier_lines(res, days)
+
     for c in picks:
         t = c["ticker"]
         c["foreign_net_5d"], c["fundamental"] = data.foreign_net_5d(t), data.fundamental(t)
@@ -188,6 +204,7 @@ def main() -> int:
             "", "## 수급·펀더멘털 (KRX 로그인 없으면 null)", "```json",
             json.dumps({"foreign_net_5d": c["foreign_net_5d"], "fundamental": c["fundamental"]}, ensure_ascii=False, indent=2),
             "```", "", "## 최근 20거래일 일봉", "```", recent.to_string(), "```",
+            *research(t, c["name"]),
         ]
         (out / f"dossier_{t}.md").write_text("\n".join(doc), encoding="utf-8")
 
@@ -235,7 +252,8 @@ def main() -> int:
                    "", "## 캔들 신호 (최근 3거래일, 최신 먼저)", "```json", json.dumps(recent_candles[t], ensure_ascii=False, indent=2), "```",
                    "", "## 수급·펀더멘털 (KRX 로그인 없으면 null)", "```json",
                    json.dumps({"foreign_net_5d": data.foreign_net_5d(t), "fundamental": data.fundamental(t)}, ensure_ascii=False, indent=2), "```",
-                   "", "## 최근 20거래일 일봉", "```", frames[t].tail(20)[["시가", "고가", "저가", "종가", "거래량"]].to_string(), "```"]
+                   "", "## 최근 20거래일 일봉", "```", frames[t].tail(20)[["시가", "고가", "저가", "종가", "거래량"]].to_string(), "```",
+                   *research(t, pf[t].get("name", t))]
             (out / f"dossier_{t}.md").write_text("\n".join(doc), encoding="utf-8")
     elif pf:
         failures["holdings"] = f"보유 종목 시세 일부를 받지 못해 점검을 건너뜁니다: {[t for t in pf if t not in frames]}"
@@ -257,6 +275,7 @@ def main() -> int:
         "backtest_by_setup_regime": pooled_regime,
         "candle_backtest": candle_stats, "validated_candles": sorted(validated),
         "candles_today": {t: rc for t, rc in recent_candles.items() if rc and rc[0]["date"] == snaps[t]["date"]}, "universe": snaps, "failures": failures,
+        "company": comp,
     }
     (out / "screen.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
     # 결재 문서 초안: 숫자 칸은 코드가 채우고, 위원장은 [[…]] 칸(부서 의견·결론)만 채웁니다.

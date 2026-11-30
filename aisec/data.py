@@ -76,6 +76,17 @@ def fundamental(ticker: str) -> dict | None:
         return None
 
 
+def market_cap_on(ticker: str, day: date) -> dict | None:
+    """그날(휴장이면 그 앞 영업일) 시가총액. 대가 점검표의 PER·PBR 에 씁니다. 실패하면 None."""
+    try:
+        df = _stock().get_market_cap((day - timedelta(days=10)).strftime("%Y%m%d"), day.strftime("%Y%m%d"), ticker)
+        if df is None or df.empty:
+            return None
+        return {"date": df.index[-1].strftime("%Y-%m-%d"), "mktcap": float(df["시가총액"].iloc[-1])}
+    except Exception:
+        return None
+
+
 def is_preferred(ticker: str) -> bool:
     """우선주 판별: 보통주 코드는 0으로 끝나고, 우선주는 5·7·9 등으로 끝납니다 (예: 005935)."""
     return not ticker.endswith("0")
