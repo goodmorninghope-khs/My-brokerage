@@ -1,0 +1,182 @@
+[
+  {
+    "ticker": "180640",
+    "name": "한진칼",
+    "verdict": "차단 → 매매 보류",
+    "shares": 7,
+    "setup": "추세지속",
+    "why": "20·60·120일선 정배열, 20일선이 오르는 중입니다",
+    "entry": 274500,
+    "entry_zone": [
+      273128,
+      275872
+    ],
+    "stop": 260775,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        301950,
+        0.5
+      ],
+      [
+        315675,
+        0.5
+      ]
+    ],
+    "target": 301950,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "20일선이 60일선 아래로 내려가면(역배열) 무효",
+    "stop_atr_multiple": 0.56
+  },
+  {
+    "ticker": "068270",
+    "name": "셀트리온",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 222000,
+    "entry_zone": [
+      220890,
+      223110
+    ],
+    "stop": 210900,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        244200,
+        0.5
+      ],
+      [
+        255300,
+        0.5
+      ]
+    ],
+    "target": 244200,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 1.36
+  },
+  {
+    "ticker": "068270",
+    "name": "셀트리온",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "추세지속",
+    "why": "20·60·120일선 정배열, 20일선이 오르는 중입니다",
+    "entry": 222000,
+    "entry_zone": [
+      220890,
+      223110
+    ],
+    "stop": 210900,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        244200,
+        0.5
+      ],
+      [
+        255300,
+        0.5
+      ]
+    ],
+    "target": 244200,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "20일선이 60일선 아래로 내려가면(역배열) 무효",
+    "stop_atr_multiple": 1.36
+  },
+  {
+    "ticker": "009540",
+    "name": "HD한국조선해양",
+    "verdict": "차단 → 매매 보류",
+    "shares": 8,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 238500,
+    "entry_zone": [
+      237308,
+      239692
+    ],
+    "stop": 226575,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        262350,
+        0.5
+      ],
+      [
+        274275,
+        0.5
+      ]
+    ],
+    "target": 262350,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 1.17
+  },
+  {
+    "ticker": "034020",
+    "name": "두산에너빌리티",
+    "verdict": "차단 → 매매 보류",
+    "shares": 42,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 47200,
+    "entry_zone": [
+      46964,
+      47436
+    ],
+    "stop": 44840,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        51920,
+        0.5
+      ],
+      [
+        54280,
+        0.5
+      ]
+    ],
+    "target": 51920,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 0.88
+  },
+  {
+    "ticker": "042660",
+    "name": "한화오션",
+    "verdict": "차단 → 매매 보류",
+    "shares": 42,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 46550,
+    "entry_zone": [
+      46317,
+      46783
+    ],
+    "stop": 44222,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        51205,
+        0.5
+      ],
+      [
+        53532,
+        0.5
+      ]
+    ],
+    "target": 51205,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 0.93
+  }
+]
