@@ -1,0 +1,332 @@
+[
+  {
+    "ticker": "180640",
+    "name": "한진칼",
+    "verdict": "차단 → 매매 보류",
+    "shares": 7,
+    "setup": "추세지속",
+    "why": "20·60·120일선 정배열, 20일선이 오르는 중입니다",
+    "entry": 269500,
+    "entry_zone": [
+      268152,
+      270848
+    ],
+    "stop": 256025,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        296450,
+        0.5
+      ],
+      [
+        309925,
+        0.5
+      ]
+    ],
+    "target": 296450,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "20일선이 60일선 아래로 내려가면(역배열) 무효",
+    "stop_atr_multiple": 0.59
+  },
+  {
+    "ticker": "068270",
+    "name": "셀트리온",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 222000,
+    "entry_zone": [
+      220890,
+      223110
+    ],
+    "stop": 210900,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        244200,
+        0.5
+      ],
+      [
+        255300,
+        0.5
+      ]
+    ],
+    "target": 244200,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 1.42
+  },
+  {
+    "ticker": "068270",
+    "name": "셀트리온",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "추세지속",
+    "why": "20·60·120일선 정배열, 20일선이 오르는 중입니다",
+    "entry": 222000,
+    "entry_zone": [
+      220890,
+      223110
+    ],
+    "stop": 210900,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        244200,
+        0.5
+      ],
+      [
+        255300,
+        0.5
+      ]
+    ],
+    "target": 244200,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "20일선이 60일선 아래로 내려가면(역배열) 무효",
+    "stop_atr_multiple": 1.42
+  },
+  {
+    "ticker": "003670",
+    "name": "포스코퓨처엠",
+    "verdict": "차단 → 매매 보류",
+    "shares": 10,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 186500,
+    "entry_zone": [
+      185568,
+      187432
+    ],
+    "stop": 177175,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        205150,
+        0.5
+      ],
+      [
+        214475,
+        0.5
+      ]
+    ],
+    "target": 205150,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.88
+  },
+  {
+    "ticker": "278470",
+    "name": "에이피알",
+    "verdict": "차단 → 매매 보류",
+    "shares": 6,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 328500,
+    "entry_zone": [
+      326858,
+      330142
+    ],
+    "stop": 312075,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        361350,
+        0.5
+      ],
+      [
+        377775,
+        0.5
+      ]
+    ],
+    "target": 361350,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.75
+  },
+  {
+    "ticker": "000810",
+    "name": "삼성화재",
+    "verdict": "차단 → 매매 보류",
+    "shares": 3,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 566000,
+    "entry_zone": [
+      563170,
+      568830
+    ],
+    "stop": 537700,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        622600,
+        0.5
+      ],
+      [
+        650900,
+        0.5
+      ]
+    ],
+    "target": 622600,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 1.09
+  },
+  {
+    "ticker": "086280",
+    "name": "현대글로비스",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "눌림목",
+    "why": "상승 추세 중 20일선까지 밀렸다가 지지받았습니다",
+    "entry": 204500,
+    "entry_zone": [
+      203478,
+      205522
+    ],
+    "stop": 194275,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        224950,
+        0.5
+      ],
+      [
+        235175,
+        0.5
+      ]
+    ],
+    "target": 224950,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 60일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 1.2
+  },
+  {
+    "ticker": "267260",
+    "name": "HD현대일렉트릭",
+    "verdict": "차단 → 매매 보류",
+    "shares": 4,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 492500,
+    "entry_zone": [
+      490038,
+      494962
+    ],
+    "stop": 467875,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        541750,
+        0.5
+      ],
+      [
+        566375,
+        0.5
+      ]
+    ],
+    "target": 541750,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.84
+  },
+  {
+    "ticker": "010140",
+    "name": "삼성중공업",
+    "verdict": "차단 → 매매 보류",
+    "shares": 122,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 16370,
+    "entry_zone": [
+      16288,
+      16452
+    ],
+    "stop": 15552,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        18007,
+        0.5
+      ],
+      [
+        18826,
+        0.5
+      ]
+    ],
+    "target": 18007,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 1.02
+  },
+  {
+    "ticker": "052690",
+    "name": "한전기술",
+    "verdict": "차단 → 매매 보류",
+    "shares": 28,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 71000,
+    "entry_zone": [
+      70645,
+      71355
+    ],
+    "stop": 67450,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        78100,
+        0.5
+      ],
+      [
+        81650,
+        0.5
+      ]
+    ],
+    "target": 78100,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 0.96
+  },
+  {
+    "ticker": "329180",
+    "name": "HD현대중공업",
+    "verdict": "차단 → 매매 보류",
+    "shares": 7,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 261000,
+    "entry_zone": [
+      259695,
+      262305
+    ],
+    "stop": 247950,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        287100,
+        0.5
+      ],
+      [
+        300150,
+        0.5
+      ]
+    ],
+    "target": 287100,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 1.09
+  }
+]
