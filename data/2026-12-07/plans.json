@@ -1,0 +1,332 @@
+[
+  {
+    "ticker": "034730",
+    "name": "SK",
+    "verdict": "차단 → 매매 보류",
+    "shares": 3,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 561000,
+    "entry_zone": [
+      558195,
+      563805
+    ],
+    "stop": 532950,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        617100,
+        0.5
+      ],
+      [
+        645150,
+        0.5
+      ]
+    ],
+    "target": 617100,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.77
+  },
+  {
+    "ticker": "068270",
+    "name": "셀트리온",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "추세지속",
+    "why": "20·60·120일선 정배열, 20일선이 오르는 중입니다",
+    "entry": 217500,
+    "entry_zone": [
+      216412,
+      218587
+    ],
+    "stop": 206625,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        239250,
+        0.5
+      ],
+      [
+        250125,
+        0.5
+      ]
+    ],
+    "target": 239250,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "20일선이 60일선 아래로 내려가면(역배열) 무효",
+    "stop_atr_multiple": 1.38
+  },
+  {
+    "ticker": "068270",
+    "name": "셀트리온",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "눌림목",
+    "why": "상승 추세 중 20일선까지 밀렸다가 지지받았습니다",
+    "entry": 217500,
+    "entry_zone": [
+      216412,
+      218587
+    ],
+    "stop": 206625,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        239250,
+        0.5
+      ],
+      [
+        250125,
+        0.5
+      ]
+    ],
+    "target": 239250,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 60일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 1.38
+  },
+  {
+    "ticker": "032830",
+    "name": "삼성생명",
+    "verdict": "차단 → 매매 보류",
+    "shares": 7,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 272000,
+    "entry_zone": [
+      270640,
+      273360
+    ],
+    "stop": 258400,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        299200,
+        0.5
+      ],
+      [
+        312800,
+        0.5
+      ]
+    ],
+    "target": 299200,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.79
+  },
+  {
+    "ticker": "018260",
+    "name": "삼성에스디에스",
+    "verdict": "차단 → 매매 보류",
+    "shares": 8,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 239500,
+    "entry_zone": [
+      238302,
+      240697
+    ],
+    "stop": 227525,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        263450,
+        0.5
+      ],
+      [
+        275425,
+        0.5
+      ]
+    ],
+    "target": 263450,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.7
+  },
+  {
+    "ticker": "298040",
+    "name": "효성중공업",
+    "verdict": "차단 → 매매 보류",
+    "shares": 0,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 2217000,
+    "entry_zone": [
+      2205915,
+      2228085
+    ],
+    "stop": 2106150,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        2438700,
+        0.5
+      ],
+      [
+        2549550,
+        0.5
+      ]
+    ],
+    "target": 2438700,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.68
+  },
+  {
+    "ticker": "010120",
+    "name": "LS ELECTRIC",
+    "verdict": "차단 → 매매 보류",
+    "shares": 12,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 160600,
+    "entry_zone": [
+      159797,
+      161403
+    ],
+    "stop": 152570,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        176660,
+        0.5
+      ],
+      [
+        184690,
+        0.5
+      ]
+    ],
+    "target": 176660,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.7
+  },
+  {
+    "ticker": "006800",
+    "name": "미래에셋증권",
+    "verdict": "차단 → 매매 보류",
+    "shares": 76,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 26100,
+    "entry_zone": [
+      25970,
+      26230
+    ],
+    "stop": 24795,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        28710,
+        0.5
+      ],
+      [
+        30015,
+        0.5
+      ]
+    ],
+    "target": 28710,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.78
+  },
+  {
+    "ticker": "012450",
+    "name": "한화에어로스페이스",
+    "verdict": "차단 → 매매 보류",
+    "shares": 2,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 728000,
+    "entry_zone": [
+      724360,
+      731640
+    ],
+    "stop": 691600,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        800800,
+        0.5
+      ],
+      [
+        837200,
+        0.5
+      ]
+    ],
+    "target": 800800,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.96
+  },
+  {
+    "ticker": "267260",
+    "name": "HD현대일렉트릭",
+    "verdict": "차단 → 매매 보류",
+    "shares": 3,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 548000,
+    "entry_zone": [
+      545260,
+      550740
+    ],
+    "stop": 520600,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        602800,
+        0.5
+      ],
+      [
+        630200,
+        0.5
+      ]
+    ],
+    "target": 602800,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.67
+  },
+  {
+    "ticker": "086280",
+    "name": "현대글로비스",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "눌림목",
+    "why": "상승 추세 중 20일선까지 밀렸다가 지지받았습니다",
+    "entry": 204500,
+    "entry_zone": [
+      203478,
+      205522
+    ],
+    "stop": 194275,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        224950,
+        0.5
+      ],
+      [
+        235175,
+        0.5
+      ]
+    ],
+    "target": 224950,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 60일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 1.15
+  }
+]
