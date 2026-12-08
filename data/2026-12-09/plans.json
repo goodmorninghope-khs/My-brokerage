@@ -1,0 +1,482 @@
+[
+  {
+    "ticker": "068270",
+    "name": "셀트리온",
+    "verdict": "차단 → 매매 보류",
+    "shares": 9,
+    "setup": "추세지속",
+    "why": "20·60·120일선 정배열, 20일선이 오르는 중입니다",
+    "entry": 219500,
+    "entry_zone": [
+      218402,
+      220597
+    ],
+    "stop": 208525,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        241450,
+        0.5
+      ],
+      [
+        252425,
+        0.5
+      ]
+    ],
+    "target": 241450,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "20일선이 60일선 아래로 내려가면(역배열) 무효",
+    "stop_atr_multiple": 1.4
+  },
+  {
+    "ticker": "028050",
+    "name": "삼성E&A",
+    "verdict": "차단 → 매매 보류",
+    "shares": 29,
+    "setup": "추세지속",
+    "why": "20·60·120일선 정배열, 20일선이 오르는 중입니다",
+    "entry": 68500,
+    "entry_zone": [
+      68158,
+      68842
+    ],
+    "stop": 65075,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        75350,
+        0.5
+      ],
+      [
+        78775,
+        0.5
+      ]
+    ],
+    "target": 75350,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "20일선이 60일선 아래로 내려가면(역배열) 무효",
+    "stop_atr_multiple": 0.92
+  },
+  {
+    "ticker": "034730",
+    "name": "SK",
+    "verdict": "차단 → 매매 보류",
+    "shares": 3,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 598000,
+    "entry_zone": [
+      595010,
+      600990
+    ],
+    "stop": 568100,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        657800,
+        0.5
+      ],
+      [
+        687700,
+        0.5
+      ]
+    ],
+    "target": 657800,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.76
+  },
+  {
+    "ticker": "032830",
+    "name": "삼성생명",
+    "verdict": "차단 → 매매 보류",
+    "shares": 7,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 274500,
+    "entry_zone": [
+      273128,
+      275872
+    ],
+    "stop": 260775,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        301950,
+        0.5
+      ],
+      [
+        315675,
+        0.5
+      ]
+    ],
+    "target": 301950,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.8
+  },
+  {
+    "ticker": "018260",
+    "name": "삼성에스디에스",
+    "verdict": "차단 → 매매 보류",
+    "shares": 7,
+    "setup": "돌파",
+    "why": "거래량을 동반해 20일 고점을 넘었습니다",
+    "entry": 280500,
+    "entry_zone": [
+      279098,
+      281902
+    ],
+    "stop": 266659,
+    "stop_pct": -4.93,
+    "targets": [
+      [
+        308550,
+        0.5
+      ],
+      [
+        322575,
+        0.5
+      ]
+    ],
+    "target": 308550,
+    "target_pct": 10.0,
+    "rr": 2.03,
+    "invalidation": "종가가 돌파한 저항선 아래로 다시 내려오면 무효",
+    "stop_atr_multiple": 0.67
+  },
+  {
+    "ticker": "028260",
+    "name": "삼성물산",
+    "verdict": "차단 → 매매 보류",
+    "shares": 6,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 313500,
+    "entry_zone": [
+      311932,
+      315067
+    ],
+    "stop": 297825,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        344850,
+        0.5
+      ],
+      [
+        360525,
+        0.5
+      ]
+    ],
+    "target": 344850,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.84
+  },
+  {
+    "ticker": "003670",
+    "name": "포스코퓨처엠",
+    "verdict": "차단 → 매매 보류",
+    "shares": 10,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 187500,
+    "entry_zone": [
+      186562,
+      188437
+    ],
+    "stop": 178125,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        206250,
+        0.5
+      ],
+      [
+        215625,
+        0.5
+      ]
+    ],
+    "target": 206250,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.8
+  },
+  {
+    "ticker": "010120",
+    "name": "LS ELECTRIC",
+    "verdict": "차단 → 매매 보류",
+    "shares": 13,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 152900,
+    "entry_zone": [
+      152136,
+      153664
+    ],
+    "stop": 145255,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        168190,
+        0.5
+      ],
+      [
+        175835,
+        0.5
+      ]
+    ],
+    "target": 168190,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.64
+  },
+  {
+    "ticker": "298040",
+    "name": "효성중공업",
+    "verdict": "차단 → 매매 보류",
+    "shares": 0,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 2189000,
+    "entry_zone": [
+      2178055,
+      2199945
+    ],
+    "stop": 2079550,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        2407900,
+        0.5
+      ],
+      [
+        2517350,
+        0.5
+      ]
+    ],
+    "target": 2407900,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.64
+  },
+  {
+    "ticker": "005490",
+    "name": "POSCO홀딩스",
+    "verdict": "차단 → 매매 보류",
+    "shares": 6,
+    "setup": "돌파",
+    "why": "거래량을 동반해 20일 고점을 넘었습니다",
+    "entry": 290500,
+    "entry_zone": [
+      289048,
+      291952
+    ],
+    "stop": 275975,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        319550,
+        0.5
+      ],
+      [
+        334075,
+        0.5
+      ]
+    ],
+    "target": 319550,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 돌파한 저항선 아래로 다시 내려오면 무효",
+    "stop_atr_multiple": 1.21
+  },
+  {
+    "ticker": "267260",
+    "name": "HD현대일렉트릭",
+    "verdict": "차단 → 매매 보류",
+    "shares": 3,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 544000,
+    "entry_zone": [
+      541280,
+      546720
+    ],
+    "stop": 516800,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        598400,
+        0.5
+      ],
+      [
+        625600,
+        0.5
+      ]
+    ],
+    "target": 598400,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.62
+  },
+  {
+    "ticker": "006800",
+    "name": "미래에셋증권",
+    "verdict": "차단 → 매매 보류",
+    "shares": 77,
+    "setup": "모멘텀",
+    "why": "20일간 10% 이상 오르며 과열 전 구간입니다",
+    "entry": 25950,
+    "entry_zone": [
+      25820,
+      26080
+    ],
+    "stop": 24652,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        28545,
+        0.5
+      ],
+      [
+        29842,
+        0.5
+      ]
+    ],
+    "target": 28545,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "종가가 20일선 아래로 내려가면 무효",
+    "stop_atr_multiple": 0.7
+  },
+  {
+    "ticker": "003550",
+    "name": "LG",
+    "verdict": "차단 → 매매 보류",
+    "shares": 18,
+    "setup": "돌파",
+    "why": "거래량을 동반해 20일 고점을 넘었습니다",
+    "entry": 108700,
+    "entry_zone": [
+      108156,
+      109243
+    ],
+    "stop": 103871,
+    "stop_pct": -4.44,
+    "targets": [
+      [
+        119570,
+        0.5
+      ],
+      [
+        125005,
+        0.5
+      ]
+    ],
+    "target": 119570,
+    "target_pct": 10.0,
+    "rr": 2.25,
+    "invalidation": "종가가 돌파한 저항선 아래로 다시 내려오면 무효",
+    "stop_atr_multiple": 0.95
+  },
+  {
+    "ticker": "096770",
+    "name": "SK이노베이션",
+    "verdict": "차단 → 매매 보류",
+    "shares": 20,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 99400,
+    "entry_zone": [
+      98903,
+      99897
+    ],
+    "stop": 94430,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        109340,
+        0.5
+      ],
+      [
+        114310,
+        0.5
+      ]
+    ],
+    "target": 109340,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 1.17
+  },
+  {
+    "ticker": "329180",
+    "name": "HD현대중공업",
+    "verdict": "차단 → 매매 보류",
+    "shares": 7,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 260500,
+    "entry_zone": [
+      259198,
+      261802
+    ],
+    "stop": 247475,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        286550,
+        0.5
+      ],
+      [
+        299575,
+        0.5
+      ]
+    ],
+    "target": 286550,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 1.03
+  },
+  {
+    "ticker": "010140",
+    "name": "삼성중공업",
+    "verdict": "차단 → 매매 보류",
+    "shares": 125,
+    "setup": "반전",
+    "why": "과매도(RSI<30) 뒤 20일선을 위로 뚫었습니다",
+    "entry": 15930,
+    "entry_zone": [
+      15850,
+      16010
+    ],
+    "stop": 15134,
+    "stop_pct": -5.0,
+    "targets": [
+      [
+        17523,
+        0.5
+      ],
+      [
+        18320,
+        0.5
+      ]
+    ],
+    "target": 17523,
+    "target_pct": 10.0,
+    "rr": 2.0,
+    "invalidation": "최근 10일 최저가를 깨면 무효",
+    "stop_atr_multiple": 0.92
+  }
+]
