@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-28",
+  "market": {
+    "date": "2026-12-24",
+    "kospi": 5246.43,
+    "change_1d_pct": 0.44,
+    "change_5d_pct": 1.8,
+    "regime": "하락장",
+    "stance": "방어: 신규 매수 최소화, 국면 성적이 플러스인 셋업만 소액",
+    "shock": false,
+    "fit": {
+      "fit": [],
+      "thin": [],
+      "avoid": [],
+      "unknown": [
+        {
+          "setup": "눌림목",
+          "trades": 6
+        },
+        {
+          "setup": "돌파",
+          "trades": 7
+        },
+        {
+          "setup": "모멘텀",
+          "trades": 18
+        },
+        {
+          "setup": "반전",
+          "trades": 18
+        },
+        {
+          "setup": "추세지속",
+          "trades": 0
+        }
+      ]
+    },
+    "shock_outlook": [
+      {
+        "step": 1,
+        "base_date": "2026-12-18",
+        "floor_5d": 4789.9,
+        "low_1d": 5089.0,
+        "high_1d": 5403.8,
+        "lower": 5089.0,
+        "upper": 5403.8,
+        "possible": true,
+        "lower_pct": -3.0,
+        "upper_pct": 3.0
+      },
+      {
+        "step": 2,
+        "base_date": "2026-12-21",
+        "floor_5d": 4920.0
+      },
+      {
+        "step": 3,
+        "base_date": "2026-12-22",
+        "floor_5d": 4811.3
+      }
+    ],
+    "recent": [
+      {
+        "date": "2026-12-17",
+        "close": 5153.66,
+        "change_pct": 2.26
+      },
+      {
+        "date": "2026-12-18",
+        "close": 5150.48,
+        "change_pct": -0.06
+      },
+      {
+        "date": "2026-12-21",
+        "close": 5290.34,
+        "change_pct": 2.72
+      },
+      {
+        "date": "2026-12-22",
+        "close": 5173.41,
+        "change_pct": -2.21
+      },
+      {
+        "date": "2026-12-23",
+        "close": 5223.44,
+        "change_pct": 0.97
+      },
+      {
+        "date": "2026-12-24",
+        "close": 5246.43,
+        "change_pct": 0.44
+      }
+    ]
+  },
+  "risk_rules": {
+    "capital": 10000000,
+    "risk_per_trade_pct": 1,
+    "max_position_pct": 20,
+    "position_flex_pct": 5,
+    "max_total_exposure_pct": 70,
+    "min_rr": 2.0,
+    "stop_loss_pct": 5,
+    "max_atr_pct": 5,
+    "max_daily_new_buys": 1,
+    "pause_until": "2026-10-16"
+  },
+  "picks": [
+    {
+      "ticker": "005380",
+      "name": "현대차",
+      "setup": "모멘텀",
+      "verdict": "차단 → 매매 보류",
+      "score": 44,
+      "rs_rating": 50,
+      "trend_template": "2/7"
+    },
+    {
+      "ticker": "066570",
+      "name": "LG전자",
+      "setup": "모멘텀",
+      "verdict": "차단 → 매매 보류",
+      "score": 41,
+      "rs_rating": 99,
+      "trend_template": "4/7"
+    },
+    {
+      "ticker": "052690",
+      "name": "한전기술",
+      "setup": "모멘텀",
+      "verdict": "차단 → 매매 보류",
+      "score": 32,
+      "rs_rating": 17,
+      "trend_template": "1/7"
+    }
+  ],
+  "other_candidates": [
+    {
+      "ticker": "034020",
+      "name": "두산에너빌리티",
+      "setup": "모멘텀",
+      "verdict": "차단 → 매매 보류"
+    }
+  ],
+  "recommend": [],
+  "waiting": [],
+  "backtest_by_setup": {
+    "눌림목": {
+      "trades": 75,
+      "win_rate_pct": 25.3,
+      "payoff": 1.96,
+      "avg_ret_pct": -1.28,
+      "total_return_pct": -15.11,
+      "mdd_pct": -21.42,
+      "reliable": true
+    },
+    "돌파": {
+      "trades": 53,
+      "win_rate_pct": 35.8,
+      "payoff": 2.52,
+      "avg_ret_pct": 1.11,
+      "total_return_pct": 11.71,
+      "mdd_pct": -9.65,
+      "reliable": true
+    },
+    "모멘텀": {
+      "trades": 90,
+      "win_rate_pct": 42.2,
+      "payoff": 2.02,
+      "avg_ret_pct": 1.53,
+      "total_return_pct": 37.71,
+      "mdd_pct": -11.87,
+      "reliable": true
+    },
+    "반전": {
+      "trades": 20,
+      "win_rate_pct": 25.0,
+      "payoff": 1.49,
+      "avg_ret_pct": -2.09,
+      "total_return_pct": -7.28,
+      "mdd_pct": -9.99,
+      "reliable": true
+    },
+    "추세지속": {
+      "trades": 66,
+      "win_rate_pct": 51.5,
+      "payoff": 1.94,
+      "avg_ret_pct": 2.83,
+      "total_return_pct": 50.15,
+      "mdd_pct": -5.13,
+      "reliable": true
+    }
+  },
+  "backtest_by_setup_regime": {
+    "눌림목": {
+      "상승장": {
+        "trades": 65,
+        "win_rate_pct": 26.2,
+        "payoff": 2.03,
+        "avg_ret_pct": -1.07,
+        "total_return_pct": -10.47,
+        "mdd_pct": -15.49,
+        "reliable": true
+      },
+      "하락장": {
+        "trades": 6,
+        "win_rate_pct": 16.7,
+        "payoff": 2.34,
+        "avg_ret_pct": -2.33,
+        "total_return_pct": -2.61,
+        "mdd_pct": -4.98,
+        "reliable": false
+      },
+      "횡보장": {
+        "trades": 4,
+        "win_rate_pct": 25.0,
+        "payoff": 0.44,
+        "avg_ret_pct": -3.23,
+        "total_return_pct": -2.63,
+        "mdd_pct": -2.63,
+        "reliable": false
+      }
+    },
+    "돌파": {
+      "상승장": {
+        "trades": 42,
+        "win_rate_pct": 33.3,
+        "payoff": 2.47,
+        "avg_ret_pct": 0.69,
+        "total_return_pct": 6.79,
+        "mdd_pct": -11.01,
+        "reliable": true
+      },
+      "하락장": {
+        "trades": 7,
+        "win_rate_pct": 28.6,
+        "payoff": 2.09,
+        "avg_ret_pct": -0.4,
+        "total_return_pct": -2.07,
+        "mdd_pct": -3.94,
+        "reliable": false
+      },
+      "횡보장": {
+        "trades": 4,
+        "win_rate_pct": 75.0,
+        "payoff": 2.94,
+        "avg_ret_pct": 8.23,
+        "total_return_pct": 6.81,
+        "mdd_pct": -1.0,
+        "reliable": false
+      }
+    },
+    "모멘텀": {
+      "상승장": {
+        "trades": 64,
+        "win_rate_pct": 42.2,
+        "payoff": 2.27,
+        "avg_ret_pct": 2.02,
+        "total_return_pct": 32.71,
+        "mdd_pct": -6.39,
+        "reliable": true
+      },
+      "하락장": {
+        "trades": 18,
+        "win_rate_pct": 44.4,
+        "payoff": 1.72,
+        "avg_ret_pct": 1.09,
+        "total_return_pct": 5.89,
+        "mdd_pct": -3.99,
+        "reliable": false
+      },
+      "횡보장": {
+        "trades": 8,
+        "win_rate_pct": 37.5,
+        "payoff": 1.18,
+        "avg_ret_pct": -1.43,
+        "total_return_pct": -2.01,
+        "mdd_pct": -3.92,
+        "reliable": false
+      }
+    },
+    "반전": {
+      "상승장": {
+        "trades": 2,
+        "win_rate_pct": 0.0,
+        "payoff": 0.0,
+        "avg_ret_pct": -5.25,
+        "total_return_pct": -1.99,
+        "mdd_pct": -1.99,
+        "reliable": false
+      },
+      "하락장": {
+        "trades": 18,
+        "win_rate_pct": 27.8,
+        "payoff": 1.48,
+        "avg_ret_pct": -1.74,
+        "total_return_pct": -5.4,
+        "mdd_pct": -8.76,
+        "reliable": false
+      }
+    },
+    "추세지속": {
+      "상승장": {
+        "trades": 66,
+        "win_rate_pct": 51.5,
+        "payoff": 1.94,
+        "avg_ret_pct": 2.83,
+        "total_return_pct": 50.15,
+        "mdd_pct": -5.13,
+        "reliable": true
+      }
+    }
+  },
+  "candle_backtest": {
+    "망치형": {
+      "trades": 79,
+      "win_rate_pct": 25.3,
+      "payoff": 3.68,
+      "avg_ret_pct": 0.51,
+      "total_return_pct": 2.85,
+      "mdd_pct": -20.46,
+      "reliable": true
+    },
+    "상승장악형": {
+      "trades": 83,
+      "win_rate_pct": 20.5,
+      "payoff": 3.06,
+      "avg_ret_pct": -0.64,
+      "total_return_pct": 20.02,
+      "mdd_pct": -24.09,
+      "reliable": true
+    },
+    "샛별형": {
+      "trades": 34,
+      "win_rate_pct": 32.4,
+      "payoff": 2.57,
+      "avg_ret_pct": 0.54,
+      "total_return_pct": 11.26,
+      "mdd_pct": -9.31,
+      "reliable": true
+    },
+    "적삼병": {
+      "trades": 4,
+      "win_rate_pct": 25.0,
+      "payoff": 6.65,
+      "avg_ret_pct": 2.42,
+      "total_return_pct": 0.43,
+      "mdd_pct": -3.04,
+      "reliable": false
+    }
+  },
+  "validated_candles": [
+    "망치형",
+    "샛별형"
+  ],
+  "candles_today": {
+    "005930": [
+      {
+        "date": "2026-12-24",
+        "pattern": "도지",
+        "kind": "중립",
+        "meaning": "시가≈종가 — 매수·매도 힘겨루기, 방향 전환 전조일 수 있음"
+      }
+    ]
+  },
+  "universe": {
+    "005930": {
+      "name": "삼성전자",
+      "source": "관심종목",
+      "date": "2026-12-24",
+      "close": 183900.0,
+      "change_1d_pct": 0.88,
+      "change_20d_pct": 7.23,
+      "ma20": 183990.0,
+      "ma60": 206750.0,
+      "rsi14": 47.8,
+      "volume_ratio": 0.67,
+      "high_52w": 374500.0,
+      "from_52w_high_pct": -50.89,
+      "rs_raw": 4.57,
+      "rs_rating": 66,
+      "rs_20d": -4.13,
+      "trend_template": "1/7"
+    },
+    "000660": {
+      "name": "SK하이닉스",
+      "source": "관심종목",
+      "date": "2026-12-24",
+      "close": 1175000.0,
+      "change_1d_pct": -1.01,
+      "change_20d_pct": 11.37,
+      "ma20": 1222100.0,
+      "ma60": 1303533.3,
+      "rsi14": 46.0,
+      "volume_ratio": 0.53,
+      "high_52w": 2987000.0,
+      "from_52w_high_pct": -60.66,
+      "rs_raw": 13.2,
+      "rs_rating": 83,
+      "rs_20d": 0.01,
+      "trend_template": "2/7"
+    },
+    "066570": {
+      "name": "LG전자",
+      "source": "관심종목",
+      "date": "2026-12-24",
+      "close": 177600.0,
+      "change_1d_pct": 4.59,
+      "change_20d_pct": 31.26,
+      "ma20": 156760.0,
+      "ma60": 158371.7,
+      "rsi14": 66.7,
+      "volume_ratio": 1.31,
+      "high_52w": 438000.0,
+      "from_52w_high_pct": -59.45,
+      "rs_raw": 31.58,
+      "rs_rating": 99,
+      "rs_20d": 19.9,
+      "trend_template": "4/7"
+    },
+    "000990": {
+      "name": "DB하이텍",
+      "source": "관심종목",
+      "date": "2026-12-24",
+      "close": 75800.0,
+      "change_1d_pct": -0.79,
+      "change_20d_pct": 13.81,
+      "ma20": 77120.0,
+      "ma60": 91103.3,
+      "rsi14": 45.9,
+      "volume_ratio": 0.43,
+      "high_52w": 230500.0,
+      "from_52w_high_pct": -67.11,
+      "rs_raw": -13.09,
+      "rs_rating": 34,
+      "rs_20d": 2.45,
+      "trend_template": "0/7"
+    },
+    "005380": {
+      "name": "현대차",
+      "source": "관심종목",
+      "date": "2026-12-24",
+      "close": 326000.0,
+      "change_1d_pct": 2.84,
+      "change_20d_pct": 25.63,
+      "ma20": 281800.0,
+      "ma60": 289083.3,
+      "rsi14": 69.2,
+      "volume_ratio": 1.95,
+      "high_52w": 783000.0,
+      "from_52w_high_pct": -58.37,
+      "rs_raw": -3.01,
+      "rs_rating": 50,
+      "rs_20d": 14.27,
+      "trend_template": "2/7"
+    },
+    "034020": {
+      "name": "두산에너빌리티",
+      "source": "관심종목",
+      "date": "2026-12-24",
+      "close": 55000.0,
+      "change_1d_pct": -3.85,
+      "change_20d_pct": 35.47,
+      "ma20": 50155.0,
+      "ma60": 54776.7,
+      "rsi14": 59.1,
+      "volume_ratio": 0.8,
+      "high_52w": 139200.0,
+      "from_52w_high_pct": -60.49,
+      "rs_raw": -24.45,
+      "rs_rating": 1,
+      "rs_20d": 24.11,
+      "trend_template": "2/7"
+    },
+    "052690": {
+      "name": "한전기술",
+      "source": "관심종목",
+      "date": "2026-12-24",
+      "close": 82400.0,
+      "change_1d_pct": -6.47,
+      "change_20d_pct": 35.97,
+      "ma20": 76675.0,
+      "ma60": 84970.0,
+      "rsi14": 55.2,
+      "volume_ratio": 0.93,
+      "high_52w": 198000.0,
+      "from_52w_high_pct": -58.38,
+      "rs_raw": -21.09,
+      "rs_rating": 17,
+      "rs_20d": 24.61,
+      "trend_template": "1/7"
+    }
+  },
+  "failures": {
+    "market_cap_top": "시가총액 순위를 받지 못했습니다: index -1 is out of bounds for axis 0 with size 0 → 관심종목만 분석합니다.",
+    "dart": "DART_API_KEY 가 없습니다 → 공시·재무 '자료 없음' → 공시·대가 점검표 없이 진행합니다.",
+    "holdings": "보유 종목 시세 일부를 받지 못해 점검을 건너뜁니다: ['011200']"
+  },
+  "company": {
+    "days": 7,
+    "tickers": {
+      "005380": {
+        "name": "현대차",
+        "disclosures": null,
+        "counts": {
+          "!": 0,
+          "내부자": 0,
+          "일반": 0
+        },
+        "masters": null
+      },
+      "066570": {
+        "name": "LG전자",
+        "disclosures": null,
+        "counts": {
+          "!": 0,
+          "내부자": 0,
+          "일반": 0
+        },
+        "masters": null
+      },
+      "052690": {
+        "name": "한전기술",
+        "disclosures": null,
+        "counts": {
+          "!": 0,
+          "내부자": 0,
+          "일반": 0
+        },
+        "masters": null
+      }
+    },
+    "error": "DART_API_KEY 가 없습니다 → 공시·재무 '자료 없음'"
+  }
+}
