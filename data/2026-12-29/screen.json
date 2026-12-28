@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-29",
+  "market": {
+    "regime": "판정불가",
+    "stance": "자료 없음 — 보수적으로",
+    "shock": true
+  },
+  "risk_rules": {
+    "capital": 10000000,
+    "risk_per_trade_pct": 1,
+    "max_position_pct": 20,
+    "position_flex_pct": 5,
+    "max_total_exposure_pct": 70,
+    "min_rr": 2.0,
+    "stop_loss_pct": 5,
+    "max_atr_pct": 5,
+    "max_daily_new_buys": 1,
+    "pause_until": "2026-10-16"
+  },
+  "picks": [
+    {
+      "ticker": "066570",
+      "name": "LG전자",
+      "setup": "모멘텀",
+      "verdict": "차단 → 매매 보류",
+      "score": 59,
+      "rs_rating": 99,
+      "trend_template": "3/7"
+    }
+  ],
+  "other_candidates": [],
+  "recommend": [],
+  "waiting": [],
+  "backtest_by_setup": {
+    "눌림목": {
+      "trades": 60,
+      "win_rate_pct": 26.7,
+      "payoff": 2.06,
+      "avg_ret_pct": -0.92,
+      "total_return_pct": -9.13,
+      "mdd_pct": -16.73,
+      "reliable": true
+    },
+    "돌파": {
+      "trades": 38,
+      "win_rate_pct": 42.1,
+      "payoff": 2.42,
+      "avg_ret_pct": 1.88,
+      "total_return_pct": 16.87,
+      "mdd_pct": -8.26,
+      "reliable": true
+    },
+    "모멘텀": {
+      "trades": 62,
+      "win_rate_pct": 41.9,
+      "payoff": 2.04,
+      "avg_ret_pct": 1.49,
+      "total_return_pct": 24.2,
+      "mdd_pct": -7.11,
+      "reliable": true
+    },
+    "반전": {
+      "trades": 14,
+      "win_rate_pct": 28.6,
+      "payoff": 1.71,
+      "avg_ret_pct": -1.28,
+      "total_return_pct": -2.99,
+      "mdd_pct": -5.96,
+      "reliable": false
+    },
+    "추세지속": {
+      "trades": 38,
+      "win_rate_pct": 52.6,
+      "payoff": 1.69,
+      "avg_ret_pct": 2.33,
+      "total_return_pct": 22.65,
+      "mdd_pct": -5.26,
+      "reliable": true
+    }
+  },
+  "backtest_by_setup_regime": {},
+  "candle_backtest": {
+    "망치형": {
+      "trades": 54,
+      "win_rate_pct": 25.9,
+      "payoff": 3.69,
+      "avg_ret_pct": 0.57,
+      "total_return_pct": -2.76,
+      "mdd_pct": -13.54,
+      "reliable": true
+    },
+    "상승장악형": {
+      "trades": 60,
+      "win_rate_pct": 21.7,
+      "payoff": 2.91,
+      "avg_ret_pct": -0.59,
+      "total_return_pct": 19.06,
+      "mdd_pct": -17.2,
+      "reliable": true
+    },
+    "샛별형": {
+      "trades": 22,
+      "win_rate_pct": 31.8,
+      "payoff": 2.57,
+      "avg_ret_pct": 0.52,
+      "total_return_pct": 7.73,
+      "mdd_pct": -6.79,
+      "reliable": true
+    },
+    "적삼병": {
+      "trades": 3,
+      "win_rate_pct": 33.3,
+      "payoff": 13.0,
+      "avg_ret_pct": 4.98,
+      "total_return_pct": 1.44,
+      "mdd_pct": -2.06,
+      "reliable": false
+    }
+  },
+  "validated_candles": [
+    "망치형",
+    "샛별형"
+  ],
+  "candles_today": {},
+  "universe": {
+    "005930": {
+      "name": "삼성전자",
+      "source": "관심종목",
+      "date": "2026-12-28",
+      "close": 179100.0,
+      "change_1d_pct": -2.61,
+      "change_20d_pct": -0.22,
+      "ma20": 183970.0,
+      "ma60": 205243.3,
+      "rsi14": 44.9,
+      "volume_ratio": 1.08,
+      "high_52w": 374500.0,
+      "from_52w_high_pct": -52.18,
+      "rs_raw": -11.07,
+      "rs_rating": 74,
+      "rs_20d": -0.22,
+      "trend_template": "2/7"
+    },
+    "066570": {
+      "name": "LG전자",
+      "source": "관심종목",
+      "date": "2026-12-28",
+      "close": 168700.0,
+      "change_1d_pct": -5.01,
+      "change_20d_pct": 15.47,
+      "ma20": 157890.0,
+      "ma60": 157625.0,
+      "rsi14": 58.5,
+      "volume_ratio": 0.84,
+      "high_52w": 438000.0,
+      "from_52w_high_pct": -61.48,
+      "rs_raw": 14.62,
+      "rs_rating": 99,
+      "rs_20d": 15.47,
+      "trend_template": "3/7"
+    },
+    "000990": {
+      "name": "DB하이텍",
+      "source": "관심종목",
+      "date": "2026-12-28",
+      "close": 72200.0,
+      "change_1d_pct": -4.75,
+      "change_20d_pct": 2.12,
+      "ma20": 77195.0,
+      "ma60": 90011.7,
+      "rsi14": 41.9,
+      "volume_ratio": 0.61,
+      "high_52w": 230500.0,
+      "from_52w_high_pct": -68.68,
+      "rs_raw": -29.22,
+      "rs_rating": 50,
+      "rs_20d": 2.12,
+      "trend_template": "0/7"
+    },
+    "034020": {
+      "name": "두산에너빌리티",
+      "source": "관심종목",
+      "date": "2026-12-28",
+      "close": 52600.0,
+      "change_1d_pct": -4.36,
+      "change_20d_pct": 19.27,
+      "ma20": 50580.0,
+      "ma60": 54288.3,
+      "rsi14": 53.7,
+      "volume_ratio": 0.64,
+      "high_52w": 139200.0,
+      "from_52w_high_pct": -62.21,
+      "rs_raw": -38.86,
+      "rs_rating": 1,
+      "rs_20d": 19.27,
+      "trend_template": "1/7"
+    },
+    "052690": {
+      "name": "한전기술",
+      "source": "관심종목",
+      "date": "2026-12-28",
+      "close": 80300.0,
+      "change_1d_pct": -2.55,
+      "change_20d_pct": 22.41,
+      "ma20": 77410.0,
+      "ma60": 84236.7,
+      "rsi14": 52.6,
+      "volume_ratio": 0.51,
+      "high_52w": 198000.0,
+      "from_52w_high_pct": -59.44,
+      "rs_raw": -34.24,
+      "rs_rating": 26,
+      "rs_20d": 22.41,
+      "trend_template": "1/7"
+    }
+  },
+  "failures": {
+    "kospi": "코스피 지수를 받지 못했습니다: '지수명' → 시장 급변으로 간주해 신규 매수를 차단합니다. 상대강도는 코스피 대비가 아닌 절대 수익률로 계산합니다.",
+    "market_cap_top": "시가총액 순위를 받지 못했습니다: index -1 is out of bounds for axis 0 with size 0 → 관심종목만 분석합니다.",
+    "000660": "000660 주가를 받지 못했습니다: Expecting value: line 13 column 1 (char 25)",
+    "005380": "005380 주가를 받지 못했습니다: Expecting value: line 13 column 1 (char 25)",
+    "dart": "DART_API_KEY 가 없습니다 → 공시·재무 '자료 없음' → 공시·대가 점검표 없이 진행합니다.",
+    "holdings": "보유 종목 시세 일부를 받지 못해 점검을 건너뜁니다: ['011200']"
+  },
+  "company": {
+    "days": 7,
+    "tickers": {
+      "066570": {
+        "name": "LG전자",
+        "disclosures": null,
+        "counts": {
+          "!": 0,
+          "내부자": 0,
+          "일반": 0
+        },
+        "masters": null
+      }
+    },
+    "error": "DART_API_KEY 가 없습니다 → 공시·재무 '자료 없음'"
+  }
+}
